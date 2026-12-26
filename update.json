@@ -1,0 +1,28 @@
+{
+  "disel": {
+    "latestVersionCode": 89,
+    "latestVersionName": "9.8",
+    "play": {
+      "minVersionCode": 0,
+      "available": false
+    },
+    "direct": {
+      "minVersionCode": 0,
+      "available": false,
+      "url": "https://mustafaaabdelazeem-cmd.github.io/disel-download/"
+    }
+  },
+  "streamfinder": {
+    "latestVersionCode": 25,
+    "latestVersionName": "1.0.24",
+    "play": {
+      "minVersionCode": 0,
+      "available": false
+    },
+    "direct": {
+      "minVersionCode": 0,
+      "available": false,
+      "url": "https://mustafaaabdelazeem-cmd.github.io/streamfinder-download/"
+    }
+  }
+}
